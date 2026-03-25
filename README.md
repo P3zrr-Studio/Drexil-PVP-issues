@@ -14,7 +14,9 @@ Get the latest updates on your favorite platforms:
 * 🟢 **[![Modrinth](https://img.shields.io/badge/MODRINTH-DOWNLOAD-00AF5C?style=for-the-badge&logo=modrinth&logoColor=white)](https://modrinth.com/resourcepack/drexil-pvp-pack-16x)** — *DREXILPVP PACK IN MODRINTH*
 * 🌍 **[![PlanetMC](https://img.shields.io/badge/PLANET_MC-DOWNLOAD-8FA32C?style=for-the-badge&logo=planet-minecraft&logoColor=white)](https://www.planetminecraft.com/texture-pack/drexil-pvp-16x-smooth-fps/)** — *DREXILPVP PACK IN PLANET MINECRAFT*
 
----### **🛠️ How to Give Feedback**
+---
+
+### **🛠️ How to Give Feedback**
 1. **Check Issues:** See if someone else already reported it.
 2. **Open New Issue:** [Click Here](https://github.com/P3zrr-Studio/Drexil-PVP-issues/issues/new)
 3. **Be Specific:** Tell us your Minecraft version and any bugs you found.
